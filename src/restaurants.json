@@ -1,0 +1,44 @@
+[
+  {
+    "id": "pana-venezuelan",
+    "name": "Pana Venezuelan",
+    "address": "2738 Mission St, Santa Cruz, CA 95060",
+    "phone": "(530) 340-6656",
+    "zip": "95060",
+    "cuisine": "Venezuelan",
+    "rating": 4.8,
+    "website": "https://panafoodtruck.com",
+    "image": "images/panavez1.jpg"
+  },
+  {
+    "id": "fusion-fare-santa-cruz",
+    "name": "Fusion Fare Restaurant",
+    "address": "1003 Cedar St, Santa Cruz, CA 95060",
+    "phone": "(831) 266-5834",
+    "zip": "95060",
+    "cuisine": "Chinese",
+    "rating": 4.8,
+    "website": "https://www.fusionfareca.com",
+    "image": "images/fusionfare.jpg"
+  },{
+    "id": "taqueria-lp",
+    "name": "Taqueria Los Pericos",
+    "address": "139 Water St, Santa Cruz, CA 95060",
+    "phone": "(831) 469-7685",
+    "zip": "95060",
+    "cuisine": "Mexican",
+    "rating": 4.7,
+    "website": "https://taquerialospericos.com",
+    "image": "images/taquerialp.jpg"
+  },{
+    "id": "gobi-bbq",
+    "name": "Gobi Mongolian BBQ",
+    "address": "1308 Pacific Ave, Santa Cruz, CA 95060",
+    "phone": "(831) 713-5991",
+    "zip": "95060",
+    "cuisine": "Stir Fry",
+    "rating": 4.7,
+    "website": "https://order.online/store/28816603",
+    "image": "images/gobibbq.jpg"
+  }
+]
